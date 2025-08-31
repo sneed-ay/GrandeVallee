@@ -1,0 +1,378 @@
+/* リセットCSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans JP', sans-serif; /* 日本語フォント */
+    line-height: 1.7;
+    color: #333;
+    background-color: #fcf8f5; /* やさしいオフホワイト */
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ヘッダー */
+.header {
+    background-color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.site-title {
+    font-family: 'Playfair Display', serif; /* 英字フォント */
+    font-size: 2.5em;
+    color: #a0522d; /* 茶色系のブランドカラー */
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* ヒーローセクション */
+.hero {
+    text-align: center;
+    padding: 80px 0;
+    background: linear-gradient(to bottom, #fcf8f5, #f5e8e1); /* 優しいグラデーション */
+}
+
+.hero-subheading {
+    font-size: 1.1em;
+    color: #a0522d;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    color: #a0522d;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.hero-image-placeholder {
+    width: 100%;
+    max-width: 600px;
+    height: 350px; /* 仮の高さ */
+    background-color: #e0d4cc; /* やさしいトーンの背景 */
+    margin: 30px auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7a6a60;
+    font-weight: 700;
+    font-size: 1.2em;
+    border: 1px dashed #a0522d;
+    overflow: hidden; /* 画像が入ることを想定 */
+}
+/* 実際の画像を入れる場合は以下のように調整してください
+.hero-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+*/
+
+.hero-description {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ボタン共通スタイル */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    letter-spacing: 0.05em;
+}
+
+.primary-btn {
+    background-color: #79a8a9; /* 青緑系のブランドカラー */
+    color: #fff;
+    border: 2px solid #79a8a9;
+}
+
+.primary-btn:hover {
+    background-color: #6a9697;
+    border-color: #6a9697;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.line-btn::before {
+    content: "LINE";
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 0.9em;
+    padding: 3px 8px;
+    background-color: #00c300; /* LINEカラー */
+    color: #fff;
+    border-radius: 5px;
+}
+
+.line-btn.large-btn {
+    padding: 18px 40px;
+    font-size: 1.3em;
+}
+
+
+/* 各セクション共通スタイル */
+section {
+    padding: 60px 0;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    text-align: center;
+    color: #a0522d;
+    margin-bottom: 40px;
+    line-height: 1.3;
+}
+
+/* お悩みセクション */
+.problem-solution {
+    background-color: #fdf6f3;
+}
+
+.problem-list {
+    list-style: none;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    padding-left: 0;
+}
+
+.problem-list li {
+    background-color: #fff;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    font-size: 1.05em;
+    color: #555;
+}
+
+.problem-list li .icon {
+    color: #79a8a9;
+    font-size: 1.2em;
+    margin-right: 10px;
+    font-weight: 700;
+}
+
+.solution-text {
+    text-align: center;
+    font-size: 1.1em;
+    color: #a0522d;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+/* プレゼント紹介導入 */
+.presents-intro {
+    text-align: center;
+}
+
+.presents-description {
+    font-size: 1.1em;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* 各プレゼントアイテム */
+.present-item {
+    padding: 50px 0;
+    background-color: #fff;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.present-item.even {
+    background-color: #fdf6f3; /* 交互に背景色を変える */
+}
+
+.present-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.present-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #79a8a9;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.present-title {
+    font-size: 1.8em;
+    color: #a0522d;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.present-image-placeholder {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    background-color: #e0d4cc;
+    margin: 0 auto 30px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7a6a60;
+    font-weight: 700;
+    border: 1px dashed #a0522d;
+    overflow: hidden;
+}
+
+.present-text {
+    font-size: 1.05em;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 行動喚起セクション */
+.call-to-action {
+    text-align: center;
+    background-color: #f5e8e1;
+    padding: 70px 0;
+}
+
+.cta-description {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.cta-note {
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 30px;
+}
+
+/* プロフィールセクション */
+.profile {
+    background-color: #fff;
+    padding: 80px 0;
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: column; /* スマートフォン対応で縦積みに */
+    align-items: center;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-image-placeholder {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* 丸いプロフィール画像 */
+    background-color: #e0d4cc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7a6a60;
+    font-weight: 700;
+    border: 2px solid #a0522d;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.profile-text {
+    text-align: center; /* スマートフォン対応で中央寄せに */
+    font-size: 1.05em;
+    color: #555;
+}
+
+.profile-text p {
+    margin-bottom: 1em;
+}
+
+
+/* フッター */
+.footer {
+    background-color: #a0522d; /* ブランドカラーの茶色 */
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9em;
+}
+
+/* レスポンシブ対応 */
+@media (min-width: 768px) {
+    .profile-content {
+        flex-direction: row; /* デスクトップで横並びに */
+        text-align: left;
+    }
+
+    .profile-image-placeholder {
+        margin-right: 30px;
+    }
+
+    .profile-text {
+        text-align: left;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero {
+        padding: 60px 0;
+    }
+    .hero-heading {
+        font-size: 2.2em;
+    }
+    .site-title {
+        font-size: 2em;
+    }
+    .section-title {
+        font-size: 1.8em;
+    }
+    .present-title {
+        font-size: 1.5em;
+    }
+    .btn {
+        width: 90%;
+        max-width: 300px;
+        font-size: 1em;
+        padding: 12px 20px;
+    }
+    .line-btn.large-btn {
+        font-size: 1.1em;
+        padding: 15px 30px;
+    }
+    .problem-list {
+        padding: 0 10px;
+    }
+}
